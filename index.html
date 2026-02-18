@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gold Rate App</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h2>Live Gold Dashboard</h2>
+
+Region:
+<select id="region">
+    <option value="india">India</option>
+    <option value="usa">USA</option>
+    <option value="uae">UAE</option>
+</select>
+
+Unit:
+<select id="unit">
+    <option value="1">1 g</option>
+    <option value="10">10 g</option>
+    <option value="31.1035">1 oz</option>
+</select>
+
+<h3 id="rate"></h3>
+<p id="time"></p>
+
+<hr>
+
+<h2>Advanced Calculator</h2>
+
+<h3>Calculate by Weight</h3>
+Weight(g): <input id="weight"><br>
+Purity:
+<select id="purity">
+    <option value="1">24K</option>
+    <option value="0.916">22K</option>
+    <option value="0.75">18K</option>
+</select><br>
+Making %: <input id="making"><br>
+GST:
+<select id="gst">
+    <option value="yes">Include</option>
+    <option value="no">Exclude</option>
+</select><br>
+
+<button onclick="calcWeight()">Calculate</button>
+<p id="weightResult"></p>
+
+<hr>
+
+<h3>Calculate by Amount</h3>
+Amount: <input id="amount"><br>
+Making %: <input id="making2"><br>
+GST:
+<select id="gst2">
+    <option value="yes">Include</option>
+    <option value="no">Exclude</option>
+</select><br>
+
+<button onclick="calcAmount()">Calculate</button>
+<p id="amountResult"></p>
+
+<hr>
+
+<canvas id="chart"></canvas>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
